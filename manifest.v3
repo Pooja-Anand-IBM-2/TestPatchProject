@@ -6,21 +6,28 @@
   <value name="system_package">no</value>
   <value name="version">1.0</value>
   <value name="name">TestPatchProject</value>
-  <null name="startup_services"/>
-  <null name="shutdown_services"/>
+  <record name="startup_services" javaclass="com.wm.util.Values">
+    <null name="wm.cloudstreams.testpatch.TestPatchProject.plm:registerProvider"/>
+  </record>
+  <record name="shutdown_services" javaclass="com.wm.util.Values">
+    <null name="wm.cloudstreams.testpatch.TestPatchProject.plm:unregisterProvider"/>
+  </record>
   <null name="replication_services"/>
-  <null name="requires"/>
+  <record name="requires" javaclass="com.wm.util.Values">
+    <value name="WmCloudStreams">12.1.0</value>
+  </record>
   <null name="lazy_load_node_types"/>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">2</value>
+  <value name="build">3</value>
   <null name="description"/>
   <value name="created_date">14-05-2026 10:41:22 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-05-14T10:41:27.651500103Z</value>
+  <value name="lastUpdated">2026-05-14T10:41:37.233840983Z</value>
   <value name="wmProjectId">fl6211baea2da74058892a42d8f24da09c</value>
   <value name="creator">Pooja Anand</value>
+  <null name="publisher"/>
 </Values>
